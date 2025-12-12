@@ -1,7 +1,42 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
 .container {
   width: 500px;
   height: 400px;
-  background-color: lightcoral;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+
+  /* display: grid;
+  grid-template-columns: 1fr; */
+}
+
+/* Profile Card */
+.prof-img {
+  width: 50%;
+  height: 200px;
+
+  border-radius: 50%;
+  object-fit: cover;
+  margin-top: 2rem;
+}
+
+.prof-card-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid red;
+}
+
+.prof-h1 {
+  font-size: 38px;
+  margin-top: 2rem;
+  margin-bottom: 0.3rem;
+}
+
+.prof-subtitle {
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 1rem;
 }
