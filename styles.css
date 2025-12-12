@@ -11,19 +11,13 @@ hr {
   margin: 0 auto;
 }
 
-.container {
-  width: 400px;
-  height: 200px;
-  /* display: grid;
-  grid-template-columns: 1fr; */
-}
-
 /* Profile Card */
 .prof-card {
   font-family: "Karla", sans-serif;
   border: 3px solid rgb(83, 83, 83);
   border-radius: 18px;
   background-color: lightgrey;
+  width: 350px;
 }
 
 .prof-img {
