@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap");
+
 * {
   padding: 0;
   margin: 0;
@@ -13,6 +15,10 @@
 }
 
 /* Profile Card */
+.prof-card {
+  font-family: "Karla", sans-serif;
+}
+
 .prof-img {
   width: 50%;
   height: 200px;
@@ -39,4 +45,21 @@
   font-size: 22px;
   font-weight: 400;
   margin-bottom: 1rem;
+}
+
+.prof-description {
+  max-width: 350px;
+  font-size: 16px;
+  margin-bottom: 1.5rem;
+}
+
+.prof-btn {
+  font-size: 18px;
+  font-weight: 600;
+  padding: 1rem 3rem;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(to bottom right, #c90a6d, #ff48a0);
+  color: white;
+  box-shadow: 4px 4px 6px black;
 }
