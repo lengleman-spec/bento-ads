@@ -90,3 +90,29 @@ hr {
   justify-items: center;
   color: rgb(83, 83, 83);
 }
+
+/* Payment Card */
+form {
+  border: 3px solid black;
+  border-radius: 15px;
+}
+
+.payment-header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 1.25rem;
+}
+
+.payment-header i {
+  font-size: 2rem;
+  margin-right: 10px;
+}
+
+.payment-card {
+  width: 80%;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
